@@ -54,6 +54,11 @@ _ARAS (Advanced Robotic and AI Solutions), Tehran, Iran_ · _Dec 2023 – Presen
 - Engineered segmentation and tracking algorithms to extract surgical tool trajectories with high accuracy.
 - Co-developed an agentic RAG surgical training assistant, achieving a **Top 10 finish at the Sharif LLM Hackathon** out of 120 teams.
 
+**Generative AI Bootcamp Mentor**  
+_Daneshkar_ · _Nov 2025 – Jun 2026_
+
+- Mentored bootcamp participants on Generative AI, LLMs, and building practical AI applications.
+
 ---
 
 ## 🎓 Education
