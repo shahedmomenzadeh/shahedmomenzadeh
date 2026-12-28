@@ -1,83 +1,102 @@
-# 👋 Hi, I'm Shahed Momenzadeh
+# Shahed Momenzadeh
 
-**AI & Machine Learning Engineer | Vision-Language & Agentic Systems | Computer Vision Researcher**
+**AI Researcher · Master's Candidate**
 
-📍 Tehran, Iran · [GitHub](https://github.com/shahedmomenzadeh) · [LinkedIn](https://www.linkedin.com/in/shahed-momenzadeh/) · 📧 [m.shahed2001@gmail.com](mailto:m.shahed2001@gmail.com)
+Tehran, Iran
 
----
+[![Resume](https://img.shields.io/badge/Resume-shahedmomenzadeh.github.io-1F4E79?style=flat-square)](https://shahedmomenzadeh.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shahed%20Momenzadeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahed-momenzadeh/)
+[![Email](https://img.shields.io/badge/Email-m.shahed2001%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:m.shahed2001@gmail.com)
 
-## 🧑‍💻 About Me
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-AI Engineer and Computer Vision Researcher pursuing a Master's in Electrical Engineering at K. N. Toosi University of Technology. I build end-to-end multimodal and agentic systems—spanning **Vision-Language Model (VLM) post-training & RL alignment (SFT / GRPO)**, **production document OCR pipelines**, **autonomous AI agents (MCP)**, and **surgical video understanding**.
+## About
 
----
+AI Researcher and Master's Candidate specializing in Large Vision-Language Models (LVLMs), Generative and Agentic AI, and LLM inference optimization. My experience includes LLM post-training and alignment (SFT and GRPO), autonomous agent architectures, end-to-end computer vision and OCR pipelines, and multimodal medical data curation using PyTorch, Hugging Face, and LangChain.
 
-## 🚀 Featured Projects
+## Selected Projects
 
-### 1. [Surgical-VLM](https://github.com/shahedmomenzadeh/Surgical-VLM) — *Vision-Language Model Post-Training, Alignment & Operative Reporting*
-End-to-end research monorepo for fine-grained cataract surgery video understanding and automated clinical operative reporting (`Qwen3-VL-2B`).
-- **4-Stage Progressive Training:** Multi-stage **SFT** (clip-level perception + long-horizon full-video coherence) followed by **GRPO** (Group Relative Policy Optimization) reinforcement learning with anti-forgetting replay.
-- **Dataset & Evaluation:** Automated dataset curation pipeline, 989 clip-level + 15 full-video benchmarking suite with **LLM-as-a-Judge** grading, and a video-to-report pipeline with **YOLO** segmentation and causal memory.
-- **Tech Stack:** `PyTorch` · `Transformers` · `TRL` · `PEFT (LoRA)` · `DeepSpeed` · `Liger-Kernel` · `FlashAttention` · `bitsandbytes` · `Weights & Biases` · `Gradio` · `uv`
+### [Multimodal LVLM Alignment and Fine-Tuning](https://github.com/shahedmomenzadeh/Surgical-VLM)
 
-### 2. [Persian OCR Pipeline](https://github.com/shahedmomenzadeh/persian-ocr) — *Local-First Modular RTL Document OCR*
-Single-GPU (6 GB VRAM–safe) modular Persian (RTL) document OCR pipeline for scanned PDFs and images, exposed via CLI and FastAPI.
-- **Hybrid Recognition & Layout:** Combines `PP-DocLayout_plus-L` layout analysis and `SLANet_plus` table structure parsing with pluggable CTC recognizers (`Bina-0.2-Rizeh`), region VLM (`Bina-0.4-Koochik` / `Nemotron-3.5-Parse`), and smart **hybrid CTC + VLM escalation** with cell-ink recovery.
-- **RTL & 2-Phase Spellchecking:** Band-aware RTL reading-order reconstruction, Unicode/ZWNJ normalization, and a 2-phase spellchecker using visual-confusion weighted **Damerau-Levenshtein / SymSpell** + **5-gram KenLM** beam-search rescoring.
-- **Tech Stack:** `PaddleOCR / PaddleX` · `Transformers` · `FastAPI` · `Uvicorn` · `Typer` · `PyPDFium2` · `OpenCV` · `KenLM` · `Pydantic` · `Docker`
+A post-training pipeline for Qwen3-VL-2B-Instruct on surgical video datasets using 4-bit QLoRA. It combines supervised fine-tuning (SFT) for domain adaptation with Group Relative Policy Optimization (GRPO) to improve multimodal reasoning and procedural narration.
 
-### 3. [Neural-Agent](https://github.com/shahedmomenzadeh/Neural-Agent) — *Always-On Personal AI Assistant*
-Minimal, containerized personal AI agent orchestrated with Docker Compose, supporting Telegram, local web UIs, persistent memory, and human-in-the-loop approvals.
-- **Agentic Architecture:** SQLite-backed inbox/outbox worker with mid-turn steering, **two-tier model routing** (`FAST_MODEL` / `STRONG_MODEL`), cron scheduling (`croniter`), and nightly memory consolidation (`/dream`).
-- **Security & Integrations:** **Model Context Protocol (MCP)** tool server, interactive Telegram Approve/Deny gates for risky commands, masked secret injection (`with-secrets`), and optional GitHub App workspace backups.
-- **Tech Stack:** `Python` · `Docker Compose` · `MCP` · `SQLite` · `Telegram Bot API` · `OpenAI-Compatible APIs` · `PyJWT` · `croniter`
+**Technologies:** Python, PyTorch, Hugging Face, LoRA/QLoRA, SFT, GRPO
 
----
+### [Local Live Voice Agent](https://github.com/shahedmomenzadeh/local-live-voice)
 
-## 🛠️ Skills & Technologies
+A low-latency, self-hosted bilingual (Persian/English) live voice assistant with a WebRTC interface, multi-model ASR and neural TTS, selectable headless CLI and OpenAI-compatible LLM backends, coding and workspace agent tools, and a bundled Siftdog and SearXNG web-search MCP server.
 
-- **Languages & Frameworks:** `Python` · `PyTorch` · `FastAPI` · `Streamlit` · `Gradio` · `Typer` · `Pydantic`
-- **LLM & VLM Post-Training:** `Transformers` · `TRL` · `PEFT / LoRA` · `GRPO / RL Alignment` · `SFT` · `DeepSpeed` · `Accelerate` · `Liger-Kernel` · `bitsandbytes` · `FlashAttention`
-- **Agentic & RAG Systems:** `Model Context Protocol (MCP)` · `LangChain` · `LangGraph` · `FAISS` · `OpenAI-Compatible APIs` · `Tool Use & Scheduling`
-- **Computer Vision & OCR:** `PaddleOCR / PaddleX` · `YOLO` · `OpenCV` · `PyPDFium2` · `Segmentation & Tracking` · `Table & Layout Parsing`
-- **NLP & Post-Processing:** `KenLM` · `SymSpell` · `RTL Reading-Order Reconstruction` · `Unicode / ZWNJ Normalization`
-- **Infra & Tooling:** `Docker` · `Docker Compose` · `SQLite` · `uv` · `Weights & Biases` · `Hugging Face Hub` · `Git / GitHub`
+**Technologies:** Python, FastAPI, WebRTC, Docker, PyTorch, Hugging Face, ASR, Neural TTS, MCP, Siftdog, SearXNG
 
----
+### [Neural-Agent](https://github.com/shahedmomenzadeh/Neural-Agent)
 
-## 💼 Work Experience
+A containerized personal AI agent built with Docker Compose, featuring an SQLite worker queue, an MCP server, two-tier LLM routing, persistent cross-session memory with nightly consolidation, cron scheduling, sandboxed execution with secret masking, and Telegram human-in-the-loop approvals.
 
-**Computer Vision Researcher**  
-_ARAS (Advanced Robotic and AI Solutions), Tehran, Iran_ · _Dec 2023 – Present_
+**Technologies:** Python, Docker Compose, SQLite, MCP, OpenAI-compatible APIs, Telegram Bot API
 
-- Developed a computer vision system for objective surgical skill assessment, including a curated dataset of 6,000+ annotated frames from cataract surgeries.
-- Engineered segmentation and tracking algorithms to extract surgical tool trajectories with high accuracy.
-- Co-developed an agentic RAG surgical training assistant, achieving a **Top 10 finish at the Sharif LLM Hackathon** out of 120 teams.
+### [Persian OCR and Document Intelligence Pipeline](https://github.com/shahedmomenzadeh/persian-ocr)
 
-**Generative AI Bootcamp Mentor**  
-_Daneshkar_ · _Nov 2025 – Jun 2026_
+A Dockerized Persian OCR system supporting PDF and image ingestion, layout and table detection, text recognition, and custom RTL post-processing, including reading-order reconstruction, text normalization, and spellchecking. It is exposed through FastAPI, a CLI, and a web interface.
 
-- Mentored bootcamp participants on Generative AI, LLMs, and building practical AI applications.
+**Technologies:** Python, FastAPI, Docker, Computer Vision, Document Layout Analysis, NLP Post-Processing
 
----
+### [Surgical Instrument Tracking and Kinematics](https://github.com/shahedmomenzadeh/tracker_dataset)
 
-## 🎓 Education
+An end-to-end surgical video analysis pipeline covering frame preprocessing, YOLO-based object detection and segmentation, and multi-object tracking with kinematic feature extraction, including velocity, acceleration, and jerk.
+
+**Technologies:** Python, OpenCV, PyTorch, YOLO, Computer Vision
+
+## Experience
+
+### Graduate Researcher (Master's Thesis)
+
+**K. N. Toosi University of Technology** · 2024–Present
+
+- Engineered an end-to-end surgical video curation pipeline integrating automated downloading, GPU-accelerated Whisper transcription, and medical accuracy refinement using specialized language models.
+- Implemented gatekeeper networks to filter non-clinical content, multimodal analysis for surgical step and complication annotation, and fault-tolerant clip segmentation with auto-generated multiple-choice benchmarks.
+- Adapted LVLMs using LoRA and 4-bit QLoRA in a two-stage SFT and GRPO pipeline with multiple-choice reward logic and custom mixed-modality patches.
+- Built a dual-granularity benchmark for clip-level atomic tasks and full-video narration, using hybrid deterministic and LLM-as-a-Judge scoring.
+- Implemented adaptive frame sampling and memory scheduling to manage resource constraints during long-video inference.
+
+### Computer Vision Researcher
+
+**ARAS (Advanced Robotic and AI Solutions)** · December 2023–Present
+
+- Designed and developed a computer vision system to analyze surgical videos and provide objective, data-driven feedback on surgeon performance.
+- Engineered a data curation pipeline producing a specialized dataset of more than 6,000 annotated frames from cataract surgeries.
+- Implemented segmentation and multi-object tracking algorithms in PyTorch to extract surgical instrument motion trajectories.
+
+### Generative AI Bootcamp Mentor
+
+**Daneshkar** · December 2025–June 2026
+
+- Mentored students in modern Generative AI workflows, prompt engineering, and LLM interaction strategies.
+- Taught vector databases (FAISS and Chroma), RAG and Agentic RAG pipelines, external API tool calling, and coordinated multi-agent AI systems.
+- Provided technical feedback, debugging support, and architectural guidance across hands-on capstone projects.
+
+## Education
 
 **K. N. Toosi University of Technology**  
-Master’s in Electrical Engineering · Tehran, Iran
+Master of Science in Electrical Engineering · Expected September 2026
 
----
+**Shiraz University of Technology**  
+Bachelor of Science in Electrical Engineering · February 2024
 
-## 🌐 Connect With Me
+## Technical Skills
 
-- [GitHub](https://github.com/shahedmomenzadeh)
+- **Languages and Frameworks:** Python, PyTorch, OpenCV, Hugging Face, FastAPI, NumPy, SQLite, Docker, Shell, Git, Jupyter Notebook
+- **Generative AI and LLMs:** LLMs, Large Vision-Language Models (LVLMs), Whisper, SFT, GRPO, LoRA/QLoRA, Prompt Engineering, Tool Calling
+- **Inference and Deployment Optimization:** vLLM, Speculative Decoding, Continuous Batching, PagedAttention, KV Cache Management, Model Quantization
+- **Agentic AI and Retrieval:** Autonomous AI Agents, MCP, RAG, Agentic RAG, Multi-Agent Systems, LangChain, LangGraph, Vector Databases (FAISS, Chroma)
+- **Computer Vision and Document AI:** Object Detection (YOLO), Semantic and Instance Segmentation, Object Tracking, OCR and Layout Analysis, Pre/Post-Processing
+
+## Contact
+
+- [Resume](https://shahedmomenzadeh.github.io)
 - [LinkedIn](https://www.linkedin.com/in/shahed-momenzadeh/)
-- 📧 [m.shahed2001@gmail.com](mailto:m.shahed2001@gmail.com)
-
----
-
-> _“Driven by curiosity, I build intelligent systems to empower discovery and decision-making.”_
-
----
-
-![Shahed's GitHub stats](https://github-readme-stats.vercel.app/api?username=shahedmomenzadeh&show_icons=true&hide_title=true)
+- [m.shahed2001@gmail.com](mailto:m.shahed2001@gmail.com)
